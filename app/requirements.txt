@@ -1,0 +1,2 @@
+fastapi:Builds the REST API.
+uvicorn[standard]:Runs the Python application server.
