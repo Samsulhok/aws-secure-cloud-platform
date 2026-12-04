@@ -22,3 +22,17 @@ module "vpc" {
     "10.0.12.0/24"
   ]
 }
+
+module "security" {
+  source = "../../modules/security"
+
+  project_name = var.project_name
+  environment  = var.environment
+
+  vpc_id = module.vpc.vpc_id
+
+  app_port = 8000
+  db_port  = 5432
+
+  alb_ingress_cidr = "0.0.0.0/0"
+}

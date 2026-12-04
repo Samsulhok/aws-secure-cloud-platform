@@ -1,0 +1,29 @@
+# Terraform
+**/.terraform/
+**/.terraform/**
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+terraform.tfvars
+terraform.tfvars.json
+*.auto.tfvars
+*.auto.tfvars.json
+
+# AWS credentials and secrets
+.aws/
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+terraform-state-backup.json
